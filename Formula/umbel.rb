@@ -1,7 +1,7 @@
 class Umbel < Formula
   desc "Run and steer coding agents from any vendor as workers over tmux"
   homepage "https://github.com/jahala/umbel"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "jq"
@@ -9,23 +9,23 @@ class Umbel < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jahala/umbel/releases/download/v0.1.0/umbel-darwin-arm64.tar.gz"
-      sha256 "6087e9ca1626a9df65b484e24ef7952cad3d008ab7f095a12c5d4b4a35641e64"
+      url "https://github.com/jahala/umbel/releases/download/v0.2.0/umbel-darwin-arm64.tar.gz"
+      sha256 "19f0505daefb7501ec96aa9143ceeb09ebec321b9d1f6c5165e6c7d768d31b63"
     end
     on_intel do
-      url "https://github.com/jahala/umbel/releases/download/v0.1.0/umbel-darwin-x64.tar.gz"
-      sha256 "2c60e247c43800f4ea1f9ba901548ccb8c38955bb3ddebc37bf1495748f6efca"
+      url "https://github.com/jahala/umbel/releases/download/v0.2.0/umbel-darwin-x64.tar.gz"
+      sha256 "11947afbfa7364a3653ec6db65270c2721678ca4083ce7e87a907ad801f9e104"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jahala/umbel/releases/download/v0.1.0/umbel-linux-arm64.tar.gz"
-      sha256 "ea9f398696c6042f01386d3b406d79d051fe4b8257d72b819c81baf4c086121b"
+      url "https://github.com/jahala/umbel/releases/download/v0.2.0/umbel-linux-arm64.tar.gz"
+      sha256 "aedf4cbbe6c2ecb158a294631b394c1fa13e36f44e0fee5de5797463de2ce7b2"
     end
     on_intel do
-      url "https://github.com/jahala/umbel/releases/download/v0.1.0/umbel-linux-x64.tar.gz"
-      sha256 "0869aa3d89cbf7facda276768a356a28742f5b312d4276713b6f5e1a6f157928"
+      url "https://github.com/jahala/umbel/releases/download/v0.2.0/umbel-linux-x64.tar.gz"
+      sha256 "8c5e3faa6a9e8fc501734ce9a69414c2872135ef5fb3c5ae3e2b45cffd78485f"
     end
   end
 
